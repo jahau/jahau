@@ -13,25 +13,30 @@ A repository is listed under **Featured Open-Source Projects** only when all of 
 
 Planned or unreleased repositories are not listed. Each row uses dynamic [shields.io](https://shields.io) badges for the latest release and the star count; star counts and release numbers are never written by hand.
 
+The table is generated: the [profile projects sync](.github/workflows/profile-projects-sync.yml) runs every Monday and on demand, and opens a pull request when the table needs to change. It lists the public repositories that are not forks, archived or templates and have a license and a published release, sorted by name. The project name comes from the repository name and the description from the repository's **About** text, so a description is changed on GitHub, not here. Do not edit the table between the `github-projects` markers by hand; the next sync would overwrite it. The installation-and-usage criterion is checked by a person when reviewing the sync pull request; a repository that does not meet it can be left out with `projects-exclude` in the workflow.
+
 Forks are not featured. The README links to the [original repositories](https://github.com/jahau?tab=repositories&type=source) and [forks](https://github.com/jahau?tab=repositories&type=fork) filters so the two stay distinguishable.
 
 Achievements, statistics, or other claims are added only when they can be verified from a public source.
 
 ## Updating
 
-1. Check the candidate repository against the criteria above, for example:
+1. Wait for the Monday sync, or run **Profile projects sync** from the Actions tab. It opens (or updates) one pull request from `automation/profile-projects-sync`, authored by `github-actions[bot]`, and starts the README check on it.
+2. Review the pull request against the criteria above, for example:
 
    ```console
    gh repo view jahau/<repo> --json isFork,visibility,licenseInfo,latestRelease
    gh release view -R jahau/<repo>
    ```
 
-2. Add or change the table row on a feature branch and open a pull request.
-3. Run the check locally:
+3. Merge it, or leave a repository out with `projects-exclude` in the workflow.
+4. To check the README locally:
 
    ```console
    python scripts/check_readme.py README.md MAINTAINING.md
    ```
+
+The sync never merges anything and never lists private repositories.
 
 ## Validation
 
