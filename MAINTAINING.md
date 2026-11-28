@@ -11,7 +11,7 @@ A repository is listed under **Featured Open-Source Projects** only when all of 
 - its README documents installation and usage, with an example or demo
 - it has a license file
 
-Planned or unreleased repositories are not listed. Each row uses dynamic [shields.io](https://shields.io) badges for the latest release and the star count; star counts and release numbers are never written by hand.
+Planned or unreleased repositories are not listed. Each row uses a dynamic [shields.io](https://shields.io) badge for the latest release; release numbers are never written by hand.
 
 The table is generated: the [profile projects sync](.github/workflows/profile-projects-sync.yml) runs every Monday and on demand, and opens a pull request when the table needs to change. It lists the public repositories that are not forks, archived or templates and have a license and a published release, sorted by name. The project name comes from the repository name and the description from the repository's **About** text, so a description is changed on GitHub, not here. Do not edit the table between the `github-projects` markers by hand; the next sync would overwrite it. The installation-and-usage criterion is checked by a person when reviewing the sync pull request; a repository that does not meet it can be left out with `projects-exclude` in the workflow.
 
