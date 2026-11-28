@@ -39,14 +39,14 @@ Original projects I created and maintain (not forks).
 <!-- github-projects:start -->
 <!-- Generated from the public GitHub repositories of jahau by the weekly profile sync. Edit a description in the repository's About text; edits here are overwritten. -->
 
-| Project | Description | Language | Release | Stars |
-|---------|-------------|----------|---------|-------|
-| [Agent Permission Map](https://github.com/jahau/agent-permission-map) | Read-only, offline map of what your AI coding agents may do without asking — permissions and MCP servers across Claude Code, Codex, Cursor, Gemini CLI and more. | TypeScript | ![Release](https://img.shields.io/github/v/release/jahau/agent-permission-map) | ![Stars](https://img.shields.io/github/stars/jahau/agent-permission-map) |
-| [Agent Session Diff](https://github.com/jahau/agent-session-diff) | Compare two AI coding-agent session exports (Claude Code, Codex CLI): file changes, commands, test runs and timing, using only what the logs record. Offline, deterministic, never executes logged commands. | Go | ![Release](https://img.shields.io/github/v/release/jahau/agent-session-diff) | ![Stars](https://img.shields.io/github/stars/jahau/agent-session-diff) |
-| [AI Repo Rules Generator](https://github.com/jahau/ai-repo-rules-generator) | Generate project-aware instructions for AI coding agents like Codex, Claude Code and GitHub Copilot. | Python | ![Release](https://img.shields.io/github/v/release/jahau/ai-repo-rules-generator) | ![Stars](https://img.shields.io/github/stars/jahau/ai-repo-rules-generator) |
-| [GitHub Contribution Doctor](https://github.com/jahau/github-contribution-doctor) | Diagnose why your Git commits don't appear on your GitHub contribution graph. | Python | ![Release](https://img.shields.io/github/v/release/jahau/github-contribution-doctor) | ![Stars](https://img.shields.io/github/stars/jahau/github-contribution-doctor) |
-| [Workflow Trust Check](https://github.com/jahau/workflow-trust-check) | Read-only, offline explainer for GitHub Actions trust boundaries | Rust | ![Release](https://img.shields.io/github/v/release/jahau/workflow-trust-check) | ![Stars](https://img.shields.io/github/stars/jahau/workflow-trust-check) |
-| [WP Security Doctor](https://github.com/jahau/wp-security-doctor) | Lightweight, read-only WordPress security scanner to detect common misconfigurations, risky file permissions and potential security issues. | Python | ![Release](https://img.shields.io/github/v/release/jahau/wp-security-doctor) | ![Stars](https://img.shields.io/github/stars/jahau/wp-security-doctor) |
+| Project | Description | Language | Release |
+|---------|-------------|----------|---------|
+| [Agent Permission Map](https://github.com/jahau/agent-permission-map) | Read-only, offline map of what your AI coding agents may do without asking — permissions and MCP servers across Claude Code, Codex, Cursor, Gemini CLI and more. | TypeScript | ![Release](https://img.shields.io/github/v/release/jahau/agent-permission-map) |
+| [Agent Session Diff](https://github.com/jahau/agent-session-diff) | Compare two AI coding-agent session exports (Claude Code, Codex CLI): file changes, commands, test runs and timing, using only what the logs record. Offline, deterministic, never executes logged commands. | Go | ![Release](https://img.shields.io/github/v/release/jahau/agent-session-diff) |
+| [AI Repo Rules Generator](https://github.com/jahau/ai-repo-rules-generator) | Generate project-aware instructions for AI coding agents like Codex, Claude Code and GitHub Copilot. | Python | ![Release](https://img.shields.io/github/v/release/jahau/ai-repo-rules-generator) |
+| [GitHub Contribution Doctor](https://github.com/jahau/github-contribution-doctor) | Diagnose why your Git commits don't appear on your GitHub contribution graph. | Python | ![Release](https://img.shields.io/github/v/release/jahau/github-contribution-doctor) |
+| [Workflow Trust Check](https://github.com/jahau/workflow-trust-check) | Read-only, offline explainer for GitHub Actions trust boundaries | Rust | ![Release](https://img.shields.io/github/v/release/jahau/workflow-trust-check) |
+| [WP Security Doctor](https://github.com/jahau/wp-security-doctor) | Lightweight, read-only WordPress security scanner to detect common misconfigurations, risky file permissions and potential security issues. | Python | ![Release](https://img.shields.io/github/v/release/jahau/wp-security-doctor) |
 
 <!-- github-projects:end -->
 
