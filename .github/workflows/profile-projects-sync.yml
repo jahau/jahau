@@ -26,16 +26,16 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    # Pinned to the commit of tag profile-consistency-v1.4.0 in
+    # Pinned to the commit of tag profile-consistency-v1.5.0 in
     # JSP-IT-Solutions-Group/.github. Update both refs together when upgrading.
-    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency-sync.yml@fa344953fae08b7d20139aab0b08aa385a43af2a # profile-consistency-v1.4.0
+    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency-sync.yml@80a923394ae37161e989c5cc72f30cdc5642d8c6 # profile-consistency-v1.5.0
     with:
       profile-path: README.md
       catalogue: false
       projects-owner: jahau
       projects-format: table
       branch: automation/profile-projects-sync
-      tooling-ref: fa344953fae08b7d20139aab0b08aa385a43af2a
+      tooling-ref: 80a923394ae37161e989c5cc72f30cdc5642d8c6
 
   start-required-checks:
     name: Start the README check on the sync pull request
