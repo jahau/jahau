@@ -26,7 +26,7 @@
 
 ## 🛠 Technologies
 
-Python · TypeScript · JavaScript · C# · C++ · C · PHP
+Python · TypeScript · JavaScript · Go · Rust · C# · C++ · C · PHP · and more
 
 React Native · WordPress · Docker · GitHub Actions
 
