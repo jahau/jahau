@@ -21,20 +21,51 @@
 - 🤖 AI platforms, automation and AI coding tools
 - 💻 Software development and system integration
 - 📱 React Native and cross-platform applications
+- 🖥 Desktop applications and local-first tools
 - 🔒 Security, infrastructure and DevOps
 - 🌍 Open-source projects and developer tooling
 
 ## 🛠 Technologies
 
-Python · TypeScript · JavaScript · Go · Rust · C# · C++ · C · PHP · and more
+Python · TypeScript · JavaScript · Go · Rust · C# · C++ · C · PHP · Kotlin · Swift · and more
 
-React Native · WordPress · Docker · GitHub Actions
+React Native · .NET · Avalonia · Qt · Tauri · Jetpack Compose · WordPress · Docker · GitHub Actions
 
 AWS · Azure · Linux · Windows
 
 ## ⭐ Featured Open-Source Projects
 
-Original projects I created and maintain (not forks).
+Original projects I created and maintain (not forks). Each one has a published release.
+
+### 🖥 Desktop applications
+
+- **[SQLite Health Studio](https://github.com/jahau/sqlite-health-studio)**: read-only SQLite inspection with integrity checks, foreign keys, storage statistics and HTML and JSON reports (C#, Avalonia).
+
+### 🔧 Infrastructure and diagnostics
+
+- **[Docker Volume Inspector](https://github.com/jahau/docker-volume-inspector)**: maps containers to volumes, classifies unused volumes and diffs snapshots, without deleting anything (Go).
+- **[Workflow Trust Check](https://github.com/jahau/workflow-trust-check)**: offline explainer for GitHub Actions trust boundaries (Rust).
+- **[Build Footprint Diff](https://github.com/jahau/build-footprint-diff)**: compares two build-output directories by size, with CI thresholds (C++).
+- **[Dev Env Receipt](https://github.com/jahau/dev-env-receipt)**: captures and compares privacy-conscious development-environment manifests (Kotlin).
+- **[Xcode Build Receipt](https://github.com/jahau/xcode-build-receipt)**: redacted, versioned receipts from Xcode result bundles (Swift).
+- **[WP Security Doctor](https://github.com/jahau/wp-security-doctor)**: read-only scanner for common WordPress misconfigurations (Python).
+- **[GitHub Contribution Doctor](https://github.com/jahau/github-contribution-doctor)**: explains why commits do not appear on the GitHub contribution graph (Python).
+
+### 🔌 API and test-data tools
+
+- **[API Response Profiler](https://github.com/jahau/api-response-profiler)**: compares API response size, timing and JSON structure between versions, with baselines and CI exit codes (Rust).
+- **[Fixture Forge HTTP](https://github.com/jahau/fixture-forge-http)**: turns HAR and JSON HTTP examples into sanitized, deterministic test fixtures (PHP).
+
+### 🤖 AI developer tools
+
+- **[Agent Permission Map](https://github.com/jahau/agent-permission-map)**: offline map of what AI coding agents may do without asking (TypeScript).
+- **[Agent Session Diff](https://github.com/jahau/agent-session-diff)**: compares two AI coding-agent session exports using only what the logs record (Go).
+- **[Agent Claim Check](https://github.com/jahau/agent-claim-check)**: checks coding-task acceptance criteria against Git changes, files and test results (TypeScript).
+- **[Agent Context Budget](https://github.com/jahau/agent-context-budget)**: inventories AI coding-agent instruction files and estimates their context cost (C#).
+- **[AI Repo Rules Generator](https://github.com/jahau/ai-repo-rules-generator)**: generates project-aware instructions for AI coding agents (Python).
+
+<details>
+<summary>All published projects with their latest release</summary>
 
 <!-- github-projects:start -->
 <!-- Generated from the public GitHub repositories of jahau by the weekly profile sync. Edit a description in the repository's About text; edits here are overwritten. -->
@@ -58,6 +89,8 @@ Original projects I created and maintain (not forks).
 | [Xcode&nbsp;Build&nbsp;Receipt](https://github.com/jahau/xcode-build-receipt) | Swift CLI that creates redacted, versioned receipts from Xcode result bundles and build settings, and compares them as Markdown reports, including build-settings drift | Swift<br>![Release](https://img.shields.io/github/v/release/jahau/xcode-build-receipt) |
 
 <!-- github-projects:end -->
+
+</details>
 
 Browse [all original repositories](https://github.com/jahau?tab=repositories&type=source). Forks of other projects are kept separately for reference and contributions: [forks](https://github.com/jahau?tab=repositories&type=fork).
 
