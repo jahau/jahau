@@ -11,11 +11,18 @@ A repository is listed under **Featured Open-Source Projects** only when all of 
 - its README documents installation and usage, with an example or demo
 - it has a license file
 
-Planned or unreleased repositories are not listed. Each row uses a dynamic [shields.io](https://shields.io) badge for the latest release; release numbers are never written by hand.
+A public, licensed original repository that has no release yet is listed separately under **In development** until its first release. Each row uses a dynamic [shields.io](https://shields.io) badge for the latest release; release numbers are never written by hand.
 
-The table is generated: the [profile projects sync](.github/workflows/profile-projects-sync.yml) runs every Monday and on demand, and opens a pull request when the table needs to change. It lists the public repositories that are not forks, archived or templates and have a license and a published release, sorted by name. The project name comes from the repository name and the description from the repository's **About** text, so a description is changed on GitHub, not here. Do not edit the table between the `github-projects` markers by hand; the next sync would overwrite it. The installation-and-usage criterion is checked by a person when reviewing the sync pull request; a repository that does not meet it can be left out with `projects-exclude` in the workflow.
+The tables are generated: the [profile projects sync](.github/workflows/profile-projects-sync.yml) runs every Monday and on demand, and opens a pull request when the tables need to change. It lists the public repositories that are not forks, archived or templates and have a license, sorted by name within each group. The project name comes from the repository name (or the `names` entry of the groups file) and the description from the repository's **About** text, so a description is changed on GitHub, not here. Do not edit anything between the `github-projects` markers by hand; the next sync would overwrite it. The installation-and-usage criterion is checked by a person when reviewing the sync pull request; a repository that does not meet it can be left out with `projects-exclude` in the workflow.
 
-Above the generated table, the same projects are grouped by area (desktop applications, mobile applications, infrastructure and diagnostics, API and test-data tools, AI developer tools), with a one-line description and the main language. These sections are written by hand, because the sync only produces the table, which sits in a collapsed `<details>` block below them. When a sync pull request adds or removes a project, add it to or remove it from the right area in the same review.
+### Use-case groups
+
+The projects are grouped by what they are used for, in the same way as the JSP-IT profile: one table per group, with the group's title and summary above it. The groups are defined in [`.github/project-groups.json`](.github/project-groups.json):
+
+- A group names its `repositories`, and can also name GitHub `topics`. A new repository with the `ai-agents` topic joins **AI coding agents** by itself; any other new repository is added to the right group in the groups file.
+- A released repository that is in no group is listed under **Other published projects**, so nothing disappears; move it into a group in the same review.
+- A group summary may be at most 1000 characters. `names` gives a display name where the one derived from the repository name is wrong (for example SQLite).
+- The platform (desktop, Android, command line) is shown in each project's description and language, not by the group.
 
 Forks are not featured. The README links to the [original repositories](https://github.com/jahau?tab=repositories&type=source) and [forks](https://github.com/jahau?tab=repositories&type=fork) filters so the two stay distinguishable.
 

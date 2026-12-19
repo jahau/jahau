@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "names": {"sqlite-health-studio": "SQLite Health Studio"},
+  "groups": [
+    {
+      "title": "🤖 AI coding agents",
+      "summary": "See what AI coding agents may do without asking, what they did in a session, whether a task's acceptance criteria are really met and what their instruction files cost, and generate project-aware instructions for them.",
+      "repositories": ["agent-permission-map", "agent-session-diff", "agent-claim-check", "agent-context-budget", "ai-repo-rules-generator"],
+      "topics": ["ai-agents"]
+    },
+    {
+      "title": "🔧 Builds, CI and developer environments",
+      "summary": "Explain GitHub Actions trust boundaries, compare build outputs and development environments, keep receipts of Xcode builds and find out why commits are missing from the contribution graph.",
+      "repositories": ["workflow-trust-check", "build-footprint-diff", "dev-env-receipt", "xcode-build-receipt", "github-contribution-doctor"]
+    },
+    {
+      "title": "🖥 Systems and containers",
+      "summary": "See which containers use which Docker volumes, and which processes write to disk and how much.",
+      "repositories": ["docker-volume-inspector", "disk-write-watch"]
+    },
+    {
+      "title": "🔐 Data, privacy and security",
+      "summary": "Check SQLite databases for integrity and storage problems, find privacy metadata in office documents before sharing them, and scan WordPress sites for common misconfigurations.",
+      "repositories": ["sqlite-health-studio", "document-privacy-studio", "wp-security-doctor"]
+    },
+    {
+      "title": "🔌 APIs and test data",
+      "summary": "Compare API responses between versions and turn recorded HTTP traffic into deterministic test fixtures.",
+      "repositories": ["api-response-profiler", "fixture-forge-http"]
+    },
+    {
+      "title": "📱 Everyday apps",
+      "summary": "Small offline apps for personal use, with no accounts or telemetry.",
+      "repositories": ["pocket-renewals"]
+    }
+  ]
+}
