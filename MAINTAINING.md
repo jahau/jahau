@@ -15,7 +15,7 @@ Planned or unreleased repositories are not listed. Each row uses a dynamic [shie
 
 The table is generated: the [profile projects sync](.github/workflows/profile-projects-sync.yml) runs every Monday and on demand, and opens a pull request when the table needs to change. It lists the public repositories that are not forks, archived or templates and have a license and a published release, sorted by name. The project name comes from the repository name and the description from the repository's **About** text, so a description is changed on GitHub, not here. Do not edit the table between the `github-projects` markers by hand; the next sync would overwrite it. The installation-and-usage criterion is checked by a person when reviewing the sync pull request; a repository that does not meet it can be left out with `projects-exclude` in the workflow.
 
-Above the generated table, the same projects are grouped by area (desktop applications, infrastructure and diagnostics, API and test-data tools, AI developer tools), with a one-line description and the main language. These sections are written by hand, because the sync only produces the table, which sits in a collapsed `<details>` block below them. When a sync pull request adds or removes a project, add it to or remove it from the right area in the same review. A **Mobile applications** area is added once a mobile app has a published release.
+Above the generated table, the same projects are grouped by area (desktop applications, mobile applications, infrastructure and diagnostics, API and test-data tools, AI developer tools), with a one-line description and the main language. These sections are written by hand, because the sync only produces the table, which sits in a collapsed `<details>` block below them. When a sync pull request adds or removes a project, add it to or remove it from the right area in the same review.
 
 Forks are not featured. The README links to the [original repositories](https://github.com/jahau?tab=repositories&type=source) and [forks](https://github.com/jahau?tab=repositories&type=fork) filters so the two stay distinguishable.
 
@@ -62,6 +62,6 @@ Recommended six pins, original projects with published releases:
 3. [workflow-trust-check](https://github.com/jahau/workflow-trust-check)
 4. [agent-permission-map](https://github.com/jahau/agent-permission-map)
 5. [sqlite-health-studio](https://github.com/jahau/sqlite-health-studio)
-6. [wp-security-doctor](https://github.com/jahau/wp-security-doctor)
+6. [document-privacy-studio](https://github.com/jahau/document-privacy-studio)
 
-The list mixes the most mature releases with the first desktop application, so the pins show more than one kind of project. Original applications are preferred over forks. When a desktop or mobile application without a release today ([disk-write-watch](https://github.com/jahau/disk-write-watch), [document-privacy-studio](https://github.com/jahau/document-privacy-studio), [pocket-renewals](https://github.com/jahau/pocket-renewals)) gets its first release, consider pinning it in place of an overlapping tool.
+The list mixes the most mature releases with two desktop applications, so the pins show more than one kind of project. Original applications are preferred over forks. [pocket-renewals](https://github.com/jahau/pocket-renewals) is a good candidate once a release includes a signed APK; v0.1.0 is source only.

@@ -40,6 +40,12 @@ Original projects I created and maintain (not forks). Each one has a published r
 ### 🖥 Desktop applications
 
 - **[SQLite Health Studio](https://github.com/jahau/sqlite-health-studio)**: read-only SQLite inspection with integrity checks, foreign keys, storage statistics and HTML and JSON reports (C#, Avalonia).
+- **[Document Privacy Studio](https://github.com/jahau/document-privacy-studio)**: local, read-only inspection of DOCX, XLSX, PPTX and ODT files for privacy metadata before sharing (Rust, Tauri, TypeScript).
+- **[Disk Write Watch](https://github.com/jahau/disk-write-watch)**: shows which processes write to disk and how much, from the operating system's I/O counters, with alerts (C++, Qt).
+
+### 📱 Mobile applications
+
+- **[Pocket Renewals](https://github.com/jahau/pocket-renewals)**: offline Android app for tracking subscriptions and recurring payments, with reminders and no accounts or telemetry (Kotlin, Jetpack Compose).
 
 ### 🔧 Infrastructure and diagnostics
 
