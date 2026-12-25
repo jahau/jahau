@@ -28,7 +28,7 @@ jobs:
       pull-requests: write
     # Pinned to the commit of tag profile-consistency-v1.10.0 in
     # JSP-IT-Solutions-Group/.github. Update both refs together when upgrading.
-    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency-sync.yml@59492476037b10c1cae45dbb2c96ea7b227f2bf0 # profile-consistency-v1.10.0
+    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency-sync.yml@804d08056b90ab45582a87a4345629b02cda2652 # profile-consistency-v1.10.0
     with:
       profile-path: README.md
       catalogue: false
