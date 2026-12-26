@@ -15,18 +15,23 @@
     },
     {
       "title": "🖥 Systems and containers",
-      "summary": "See which containers use which Docker volumes, and which processes write to disk and how much.",
-      "repositories": ["docker-volume-inspector", "disk-write-watch"]
+      "summary": "See which containers use which Docker volumes, which processes write to disk and how much, and what your development tools and containers use of the computer's resources.",
+      "repositories": ["docker-volume-inspector", "disk-write-watch", "dev-resource-monitor"]
     },
     {
       "title": "🔐 Data, privacy and security",
-      "summary": "Check SQLite databases for integrity and storage problems, find privacy metadata in office documents before sharing them, and scan WordPress sites for common misconfigurations.",
-      "repositories": ["sqlite-health-studio", "document-privacy-studio", "wp-security-doctor"]
+      "summary": "Check SQLite databases for integrity and storage problems, find privacy metadata in office documents and redact screenshots and logs before sharing them, and scan WordPress sites for common misconfigurations.",
+      "repositories": ["sqlite-health-studio", "document-privacy-studio", "local-redact-studio", "wp-security-doctor"]
     },
     {
       "title": "🔌 APIs and test data",
       "summary": "Compare API responses between versions and turn recorded HTTP traffic into deterministic test fixtures.",
       "repositories": ["api-response-profiler", "fixture-forge-http"]
+    },
+    {
+      "title": "🎬 Release and showcase videos",
+      "summary": "Make short videos and GIFs that show a software release or a GitHub project, without accounts or cloud services.",
+      "repositories": ["release-reel"]
     },
     {
       "title": "📱 Everyday apps",
