@@ -66,20 +66,22 @@ Explain GitHub Actions trust boundaries, compare build outputs and development e
 
 #### 🖥 Systems and containers
 
-See which containers use which Docker volumes, and which processes write to disk and how much.
+See which containers use which Docker volumes, which processes write to disk and how much, and what your development tools and containers use of the computer's resources.
 
 | Project | Description | Details |
 |---------|-------------|---------|
+| [Dev&nbsp;Resource&nbsp;Monitor](https://github.com/jahau/dev-resource-monitor) | Desktop resource monitor for developers (Rust, Tauri, TypeScript): groups processes into Docker, IDE, Node.js and database workloads with history and local alerts. | Rust<br>![Release](https://img.shields.io/github/v/release/jahau/dev-resource-monitor) |
 | [Disk&nbsp;Write&nbsp;Watch](https://github.com/jahau/disk-write-watch) | Lightweight Qt 6 desktop app that flags unexpectedly high per-process disk write activity on Linux and Windows, from logical I/O counters. Read-only; never claims to measure SSD wear. | C++<br>![Release](https://img.shields.io/github/v/release/jahau/disk-write-watch) |
 | [Docker&nbsp;Volume&nbsp;Inspector](https://github.com/jahau/docker-volume-inspector) | Read-only Docker volume inspector: container-to-volume mapping, unused-volume classification, sizes when available, JSON and terminal reports, snapshot diffs. Never deletes anything. | Go<br>![Release](https://img.shields.io/github/v/release/jahau/docker-volume-inspector) |
 
 #### 🔐 Data, privacy and security
 
-Check SQLite databases for integrity and storage problems, find privacy metadata in office documents before sharing them, and scan WordPress sites for common misconfigurations.
+Check SQLite databases for integrity and storage problems, find privacy metadata in office documents and redact screenshots and logs before sharing them, and scan WordPress sites for common misconfigurations.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Document&nbsp;Privacy&nbsp;Studio](https://github.com/jahau/document-privacy-studio) | Local-first, read-only desktop app (Tauri, Rust, TypeScript) that inspects DOCX, XLSX, PPTX and ODT files for privacy metadata before sharing. | Rust<br>![Release](https://img.shields.io/github/v/release/jahau/document-privacy-studio) |
+| [Local&nbsp;Redact&nbsp;Studio](https://github.com/jahau/local-redact-studio) | Offline desktop app (C# and Avalonia) that redacts screenshots and logs before you share them: solid pixel replacement, text pattern detection, metadata removal. | C#<br>![Release](https://img.shields.io/github/v/release/jahau/local-redact-studio) |
 | [SQLite&nbsp;Health&nbsp;Studio](https://github.com/jahau/sqlite-health-studio) | Read-only SQLite inspection desktop app (C# and Avalonia): integrity checks, foreign keys, page and freelist statistics, index observations, HTML and JSON reports. | C#<br>![Release](https://img.shields.io/github/v/release/jahau/sqlite-health-studio) |
 | [WP&nbsp;Security&nbsp;Doctor](https://github.com/jahau/wp-security-doctor) | Lightweight, read-only WordPress security scanner to detect common misconfigurations, risky file permissions and potential security issues. | Python<br>![Release](https://img.shields.io/github/v/release/jahau/wp-security-doctor) |
 
@@ -91,6 +93,14 @@ Compare API responses between versions and turn recorded HTTP traffic into deter
 |---------|-------------|---------|
 | [API&nbsp;Response&nbsp;Profiler](https://github.com/jahau/api-response-profiler) | Rust CLI that compares HTTP API response size, timing and JSON structure between application versions, with baselines, thresholds and CI-friendly exit codes. | Rust<br>![Release](https://img.shields.io/github/v/release/jahau/api-response-profiler) |
 | [Fixture&nbsp;Forge&nbsp;HTTP](https://github.com/jahau/fixture-forge-http) | PHP CLI that turns explicitly supplied HAR and JSON HTTP examples into sanitized, deterministic test fixtures | PHP<br>![Release](https://img.shields.io/github/v/release/jahau/fixture-forge-http) |
+
+#### 🎬 Release and showcase videos
+
+Make short videos and GIFs that show a software release or a GitHub project, without accounts or cloud services.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Release&nbsp;Reel](https://github.com/jahau/release-reel) | Local-first editor for short software release and GitHub project showcase videos. Exports MP4 and GIF with FFmpeg, no accounts or cloud services. | TypeScript<br>![Release](https://img.shields.io/github/v/release/jahau/release-reel) |
 
 #### 📱 Everyday apps
 
