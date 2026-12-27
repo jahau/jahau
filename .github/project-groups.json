@@ -19,9 +19,9 @@
       "repositories": ["docker-volume-inspector", "disk-write-watch", "dev-resource-monitor"]
     },
     {
-      "title": "🔐 Data, privacy and security",
-      "summary": "Check SQLite databases for integrity and storage problems, find privacy metadata in office documents and redact screenshots and logs before sharing them, and scan WordPress sites for common misconfigurations.",
-      "repositories": ["sqlite-health-studio", "document-privacy-studio", "local-redact-studio", "wp-security-doctor"]
+      "title": "🔐 Data and security",
+      "summary": "Check SQLite databases for integrity and storage problems and scan WordPress sites for common misconfigurations.",
+      "repositories": ["sqlite-health-studio", "wp-security-doctor"]
     },
     {
       "title": "🔌 APIs and test data",
