@@ -116,6 +116,17 @@ Forks and archived repositories are not listed.
 
 Browse [all original repositories](https://github.com/jahau?tab=repositories&type=source). Forks of other projects are kept separately for reference and contributions: [forks](https://github.com/jahau?tab=repositories&type=fork).
 
+### 🏢 Created by me, now at JSP-IT
+
+I started these projects here, and my company JSP-IT Solutions develops them now.
+
+| Project | Description |
+|---------|-------------|
+| [Document&nbsp;Privacy&nbsp;Studio](https://github.com/JSP-IT/document-privacy-studio) | Desktop app that shows what a Word, Excel, PowerPoint or OpenDocument file reveals before you share it. |
+| [Local&nbsp;Redact&nbsp;Studio](https://github.com/JSP-IT/local-redact-studio) | Desktop app that redacts screenshots and logs before you share them. |
+
+More business software: [JSP-IT on GitHub](https://github.com/JSP-IT).
+
 ## 📊 Open Source
 
 I enjoy building lightweight, useful tools that solve
