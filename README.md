@@ -108,6 +108,14 @@ Small offline apps for personal use, with no accounts or telemetry.
 |---------|-------------|---------|
 | [Pocket&nbsp;Renewals](https://github.com/jahau/pocket-renewals) | Offline-first Android app (Kotlin, Jetpack Compose) for tracking subscriptions and recurring payments, with reminders and JSON backup. No accounts, no telemetry. | Kotlin<br>![Release](https://img.shields.io/github/v/release/jahau/pocket-renewals) |
 
+#### Other published projects
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Browser&nbsp;State&nbsp;Diff](https://github.com/jahau/browser-state-diff) | DevTools panel that compares snapshots of a site's localStorage, sessionStorage and IndexedDB structure to catch storage migration regressions, built with TypeScript and React. | TypeScript<br>![Release](https://img.shields.io/github/v/release/jahau/browser-state-diff) |
+| [Sample&nbsp;Library&nbsp;Index](https://github.com/jahau/sample-library-index) | Local-first desktop app that indexes, searches and finds exact duplicates in your own WAV, AIFF and FLAC sample library, built with Rust and Tauri. | Rust<br>![Release](https://img.shields.io/github/v/release/jahau/sample-library-index) |
+| [Ssh&nbsp;Config&nbsp;Studio](https://github.com/jahau/ssh-config-studio) | Desktop app that inspects and diagnoses OpenSSH client configuration locally, without connecting to any host. Built with Go, Wails and TypeScript. | Go<br>![Release](https://img.shields.io/github/v/release/jahau/ssh-config-studio) |
+
 Forks and archived repositories are not listed.
 
 <!-- github-projects:end -->
