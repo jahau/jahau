@@ -56,7 +56,7 @@ The sync never merges anything and never lists private repositories.
 - external links and images return a non-error HTTP status, and `http://` links are flagged
 - shields.io GitHub badges refer to a repository that exists, because shields.io renders an image even for a missing repository
 
-`--offline` skips the network checks. The [README check workflow](.github/workflows/readme-check.yml) runs it on every push and pull request and weekly, to catch links that break later.
+`--offline` skips the network checks. The [README check workflow](.github/workflows/readme-check.yml) runs it on every push and weekly, to catch links that break later.
 
 ## Pinned repositories
 

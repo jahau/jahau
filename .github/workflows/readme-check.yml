@@ -1,7 +1,8 @@
 name: README check
+# Every branch of this repository is checked when it is pushed. There is no pull_request trigger on purpose: GitHub holds that run
+# for an approval when a bot has opened the pull request, and the automatic merge of the weekly sync would wait for it.
 on:
   push:
-  pull_request:
   schedule:
     - cron: "17 6 * * 1"
   workflow_dispatch:
